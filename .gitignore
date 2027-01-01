@@ -1,0 +1,6 @@
+.env
+.env.*
+*.receipt.json
+*.lock
+premiere-work/
+__pycache__/

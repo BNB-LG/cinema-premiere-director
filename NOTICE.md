@@ -1,0 +1,2 @@
+# Example media and attribution
+The featured fictional example is original AI-generated media produced for this project using Seedance 2.0 Mini through LeapLark. It is published without audio. The project does not include any third-party social video, recognizable movie scenes, music, photographs or personal credentials. Product names identify the tools used, not an endorsement. Review third-party model terms and rights to your own inputs before public distribution.
