@@ -1,7 +1,7 @@
 # Cinema Premiere Director 🎬
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-**Turn anything into a blockbuster premiere.** Give your Agent a product, an everyday object, or an original joke. It plans an 10-second cinema crowd reaction, asks about your budget when needed, and generates a real video through LeapLark Seedance.
+**Turn anything into a blockbuster premiere.** Give your Agent a product, an everyday object, or an original joke. It plans a 10-second cinema crowd reaction, asks about your budget when needed, and generates a real video through LeapLark Seedance.
 
 ![Real generated example](assets/duck-demo.gif)
 
@@ -10,7 +10,7 @@
 The rubber duck premiere above is fictional AI-generated material, not real audience footage.
 
 ## Install
-Clone or download this repository, then tell your Agent: “Install the Skill in this folder and use it to create a fictional cinema premiere for my favorite coffee mug.” Codex and other compatible Agent Skill hosts recognize `SKILL.md`; use the host's own installation instructions. For hosts supporting project skills, place the whole folder under .agents/skills/ or follow the host’s installation guide. No separate paid Skill subscription is required. Actual video generation requires model credits.
+Clone or [download this repository](https://github.com/BNB-LG/cinema-premiere-director/archive/refs/heads/main.zip), then tell your Agent: “Install the Skill in this folder and use it to create a fictional cinema premiere for my favorite coffee mug.” Codex and other compatible Agent Skill hosts recognize `SKILL.md`; use the host's own installation instructions. For hosts supporting project skills, place the whole folder under .agents/skills/ or follow the host’s installation guide. No separate paid Skill subscription is required. Actual video generation requires model credits.
 
 ## How it works
 1. Describe your subject in your own words.
@@ -21,7 +21,7 @@ Clone or download this repository, then tell your Agent: “Install the Skill in
 [Full Skill](SKILL.md) · [API workflow](references/leaplark.md) · [Model prices](https://leaplark.ai/models/)
 
 ## Pricing and scope
-The actual example used Seedance 2.0 Mini, 720p, 10 seconds, on LeapLark. At the verified catalog rate it was estimated at about $0.289428 (actual net charge not independently verified). Prices change. The Skill calls a public catalog for a fresh estimate and never starts a paid job without authorized scope. The included CLI is text-to-video; reference-media generation requires a compatible host/provider tool.
+The actual example used Seedance 2.0 Mini, 720p, 10 seconds, on LeapLark. At the verified catalog rate it was estimated at about $0.289 (actual net charge not independently verified). Prices change. The Skill calls a public catalog for a fresh estimate and never starts a paid job without authorized scope. The included CLI is text-to-video; reference-media generation requires a compatible host/provider tool.
 
 No copied trend clips or soundtracks. Use original or authorized material and clearly label fictional AI content. No claim of guaranteed views, virality or actual endorsements.
 
